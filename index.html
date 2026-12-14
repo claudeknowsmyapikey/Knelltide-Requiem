@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0a1012">
+  <title>Knelltide · Requiem | Free dark fantasy action RPG for Windows</title>
+  <meta name="description" content="Forty-three passengers vanished at sea. You still have your ticket. Explore five regions and choose the bell’s final toll in this free single-player action RPG.">
+  <meta property="og:title" content="Knelltide · Requiem">
+  <meta property="og:description" content="Forty-three passengers vanished at sea. You still have your ticket. A free dark fantasy game for Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://claudeknowsmyapikey.github.io/Knelltide-Requiem/">
+  <meta property="og:image" content="https://claudeknowsmyapikey.github.io/Knelltide-Requiem/media/coast.jpg">
+  <meta property="og:image:alt" content="A knight in red faces the Salt Abbey under an eclipse">
+  <link rel="icon" href="media/seal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a href="#play" class="skip">Skip to download instructions</a>
+  <header>
+    <a class="wordmark" href="#top" aria-label="Knelltide home"><img src="media/seal.svg" width="41" height="41" alt="">Knelltide</a>
+    <nav aria-label="Main">
+      <a href="#world">The world</a>
+      <a href="#cast">Characters</a>
+      <a href="#play">How to play</a>
+    </nav>
+    <a class="external" href="https://github.com/claudeknowsmyapikey/Knelltide-Requiem">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section id="top" class="hero" aria-label="Knelltide Requiem">
+      <img class="coast" src="media/coast.jpg" alt="A red-cloaked knight facing the Salt Abbey beneath an eclipse" width="1920" height="1061" fetchpriority="high">
+      <div class="copy">
+        <p class="label">A dark fantasy action RPG</p>
+        <h1>Knelltide <span>Requiem</span></h1>
+        <p class="lead">Forty-three passengers vanished at sea.<br>You still have your ticket.</p>
+        <div class="actions">
+          <a class="primary" href="https://github.com/claudeknowsmyapikey/Knelltide-Requiem/releases/download/v2.0.0/Knelltide-Requiem-Windows-x64.zip" data-download><span aria-hidden="true">↓</span>Download for Windows</a>
+          <button type="button" id="watch" aria-haspopup="dialog"><span aria-hidden="true">▶</span>Play trailer</button>
+        </div>
+        <p class="meta">Free <i></i> Windows x64 <i></i> 496 MB <i></i> v2.0.0</p>
+      </div>
+      <a href="#world" class="scroll label">Explore the Sound <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section id="world" class="wrap">
+      <p class="label rule">The ferry chart</p>
+      <h2>Five shores of the Sound</h2>
+      <div class="atlas">
+        <div class="places" role="tablist" aria-label="Regions" aria-orientation="vertical">
+          <button id="tab-abbey" role="tab" aria-selected="true" aria-controls="abbey" tabindex="0"><span>01</span>The Salt Abbey</button>
+          <button id="tab-wilds" role="tab" aria-selected="false" aria-controls="wilds" tabindex="-1"><span>02</span>Bellroot Wilds</button>
+          <button id="tab-kiln" role="tab" aria-selected="false" aria-controls="kiln" tabindex="-1"><span>03</span>Kiln of Names</button>
+          <button id="tab-starwell" role="tab" aria-selected="false" aria-controls="starwell" tabindex="-1"><span>04</span>The Starwell</button>
+          <button id="tab-lowwater" role="tab" aria-selected="false" aria-controls="lowwater" tabindex="-1"><span>05</span>Lowwater Ward</button>
+        </div>
+        <div class="regions">
+          <figure id="abbey" role="tabpanel" aria-labelledby="tab-abbey" tabindex="0">
+            <img src="media/abbey.webp" alt="Beneath an eclipse, a pilgrim crosses the lamp-lit bridge to the abbey." loading="lazy">
+            <figcaption>Two chapels flank the sea bridge. The keeper offers a choice. Follow the bell’s breath west, or find its tongue in the fires to the east.</figcaption>
+          </figure>
+          <figure id="wilds" role="tabpanel" aria-labelledby="tab-wilds" tabindex="0" hidden>
+            <img src="media/wilds.webp" alt="Sunlight falls through the trees onto a path lit by candles." loading="lazy">
+            <figcaption>A page has torn itself from the ferry register and taken wing. Cross the spring and look for a little light among the roots.</figcaption>
+          </figure>
+          <figure id="kiln" role="tabpanel" aria-labelledby="tab-kiln" tabindex="0" hidden>
+            <img src="media/kiln.webp" alt="A vast wheel hangs above the orange glow of the foundry." loading="lazy">
+            <figcaption>High above the casting floor, the counterweight is stuck. Below it, the sexton works on a heart that can count.</figcaption>
+          </figure>
+          <figure id="starwell" role="tabpanel" aria-labelledby="tab-starwell" tabindex="0" hidden>
+            <img src="media/starwell.webp" alt="A pale astronomical dial stands in the snow beneath a blue sky." loading="lazy">
+            <figcaption>Two paths run through the ice, one for summer and one for winter. Somewhere above them swims a witness to the wreck.</figcaption>
+          </figure>
+          <figure id="lowwater" role="tabpanel" aria-labelledby="tab-lowwater" tabindex="0" hidden>
+            <img src="media/lowwater.webp" alt="Lamps shine through the flooded streets of a town under the sea." loading="lazy">
+            <figcaption>Down in the bay a whole town holds its breath. Change the water level and walk the same streets again, one storey lower.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section id="cast" class="wrap">
+      <p class="label rule">The register</p>
+      <div class="row">
+        <h2>Those who remember</h2>
+        <div class="pager">
+          <button type="button" id="prev" aria-label="Previous character" aria-controls="portraits">←</button>
+          <button type="button" id="next" aria-label="Next character" aria-controls="portraits">→</button>
+        </div>
+      </div>
+      <div id="portraits" tabindex="0" aria-label="Character portraits" role="region">
+        <article>
+          <img src="media/sella.webp" alt="A masked keeper in a crown of gold rays" loading="lazy">
+          <h3>Sella</h3><p class="label">Keeper of the quay</p>
+          <p>She knows the red cloak well enough to spot a loose stitch at a glance.</p>
+        </article>
+        <article>
+          <img src="media/pell.webp" alt="A fox in round spectacles holds the ferry ledger" loading="lazy">
+          <h3>Pell</h3><p class="label">Keeper of small words</p>
+          <p>Before this fox asks your name, he’ll need to count your ears.</p>
+        </article>
+        <article>
+          <img src="media/veyr.webp" alt="A white hind with shining bells on her antlers" loading="lazy">
+          <h3>Veyr</h3><p class="label">The Lantern Hind</p>
+          <p>She gave the children her bells so they could find each other in the dark.</p>
+        </article>
+        <article>
+          <img src="media/brass.webp" alt="A little metal creature with glowing fins" loading="lazy">
+          <h3>Brass</h3><p class="label">Son of Garran</p>
+          <p>Hold out your hand. Something inside the metal ticks in groups of four.</p>
+        </article>
+        <article>
+          <img src="media/mire.webp" alt="A red crab carries a tiny lighthouse on its shell" loading="lazy">
+          <h3>Mire</h3><p class="label">Keeper of the low light</p>
+          <p>Mind your boots. The lighthouse on his back has six sleeping tenants.</p>
+        </article>
+        <article>
+          <img src="media/nacre.webp" alt="A great luminous whale drifting through the aurora" loading="lazy">
+          <h3>Nacre</h3><p class="label">Mother of the Sound</p>
+          <p>The last ferry left a wake in the sky. Nacre remembers who was aboard.</p>
+        </article>
+      </div>
+    </section>
+    <section id="play" class="wrap">
+      <div class="start">
+        <p class="label rule">Windows x64</p>
+        <h2>Begin your journey</h2>
+        <p>A free, single-player game. Play offline with a keyboard and mouse or a controller.</p>
+        <a class="primary" href="https://github.com/claudeknowsmyapikey/Knelltide-Requiem/releases/download/v2.0.0/Knelltide-Requiem-Windows-x64.zip" data-download><span aria-hidden="true">↓</span>Download for Windows</a>
+        <p class="meta">v2.0.0 <i></i> 496 MB <i></i> ZIP</p>
+      </div>
+      <div class="guide">
+        <details open>
+          <summary>Installation</summary>
+          <p>Choose <strong>Extract All</strong> on the downloaded ZIP. Open <strong>Knelltide Requiem</strong>, then <strong>Windows</strong>. Run <strong>Knelltide.exe</strong> and choose <strong>Begin Journey</strong>.</p>
+          <p>Use a current Vulkan-capable graphics driver. Try Low in Settings if performance dips. The game contains flashing effects and fantasy combat.</p>
+        </details>
+        <details>
+          <summary>Your first crossing</summary>
+          <p>Talk to the masked keeper on the right. Rest at the bell among the candles to refill your grace and set a checkpoint. Turn around there to find the stairs to the docks.</p>
+          <p>Guard just before impact to parry. Keep some stamina for a dodge. If you fall, collect your cinders before you die again.</p>
+        </details>
+        <details>
+          <summary>Controls and saves</summary>
+          <p>Move with WASD, lock on with Q and interact with E. Click to strike or right-click for a heavy attack. Hold Ctrl to guard, dodge with Space and heal with F.</p>
+          <p>Press M for your map and I for the register. Continue returns you to your last bell. One journey is saved per Windows profile.</p>
+          <p><a href="https://github.com/claudeknowsmyapikey/Knelltide-Requiem#controls">Full controls and gamepad bindings ↗</a></p>
+        </details>
+        <details>
+          <summary>Verify the download</summary>
+          <p>The executable is unsigned. Download from the <a href="https://github.com/claudeknowsmyapikey/Knelltide-Requiem/releases/tag/v2.0.0">official release</a>. Check the ZIP’s SHA-256 against this value before opening it. If it differs, discard the file.</p>
+          <code>116fee2dd3d38857f8d49bd617fd09b6e6312e41df5ac4730c43deb02aeede7b</code>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="wordmark" href="#top"><img src="media/seal.svg" width="40" height="40" alt="">Knelltide</a>
+    <p>Made with Godot, Blender and generative AI. Voices are synthesized.</p>
+    <a class="external" href="https://github.com/claudeknowsmyapikey/Knelltide-Requiem/issues">Share feedback <span aria-hidden="true">↗</span></a>
+  </footer>
+  <dialog aria-label="Requiem gameplay trailer">
+    <form method="dialog"><button aria-label="Close trailer" autofocus>Close <span aria-hidden="true">×</span></button></form>
+    <video controls preload="none" playsinline poster="media/pilgrim.webp" src="media/requiem.mp4" aria-label="Knelltide Requiem gameplay trailer with in-game subtitles"></video>
+  </dialog>
+</body>
+</html>

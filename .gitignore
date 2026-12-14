@@ -1,0 +1,15 @@
+# The site is the only content permitted in this repository.
+*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/site.js
+!/style.css
+!/media/
+!/media/*.ttf
+!/media/OFL-*.txt
+!/media/*.jpg
+!/media/*.webp
+!/media/seal.svg
+!/media/requiem.mp4
